@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Vasu Panseriya 👋</h1>
-<h3 align="center">Full-Stack Developer · ML Engineer · AI Builder</h3>
+<h3 align="center"> · ai Engineer · AI Builder</h3>
 
 <p align="center">
   <a href="mailto:vasupanseriya135@gmail.com">
